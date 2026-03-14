@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Hope & Change NGO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-heart"></i> <span>PUNARVABA FOUNDATION</span> 
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="programs.html" class="nav-link">Programs</a>
+                <!-- <a href="get-involved.html" class="nav-link">Get Involved</a> -->
+                <a href="gallery.html" class="nav-link active">Gallery</a>
+                <!-- <a href="donate.html" class="nav-link donate-btn">Donate</a> -->
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Gallery</h1>
+            <p>Visual stories of our impact and community work</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Activities & Impact</h2>
+                <p>Photos from our programs and events</p>
+            </div>
+
+            <div class="gallery-filter">
+                <button class="filter-btn active" onclick="filterGallery('all')">All</button>
+                <button class="filter-btn" onclick="filterGallery('education')">Education</button>
+                <button class="filter-btn" onclick="filterGallery('health')">Health</button>
+                <button class="filter-btn" onclick="filterGallery('environment')">Environment</button>
+                <button class="filter-btn" onclick="filterGallery('events')">Events</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <!-- Education -->
+                <div class="gallery-item" data-category="education">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="gallery-overlay">
+                            <p>Children in Classroom</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="education">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <div class="gallery-overlay">
+                            <p>Learning Activity</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="education">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <div class="gallery-overlay">
+                            <p>Digital Literacy Program</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Health -->
+                <div class="gallery-item" data-category="health">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <div class="gallery-overlay">
+                            <p>Health Camp</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="health">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <div class="gallery-overlay">
+                            <p>Medical Check-up</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="health">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        <div class="gallery-overlay">
+                            <p>Health Awareness Workshop</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Environment -->
+                <div class="gallery-item" data-category="environment">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <div class="gallery-overlay">
+                            <p>Tree Plantation Drive</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="environment">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);">
+                        <div class="gallery-overlay">
+                            <p>Environmental Cleanup</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="environment">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #2ee0cf 0%, #6bce cf 100%);">
+                        <div class="gallery-overlay">
+                            <p>Green Initiative</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Events -->
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #ff6348 0%, #ff5733 100%);">
+                        <div class="gallery-overlay">
+                            <p>Donation Drive</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="gallery-overlay">
+                            <p>Volunteer Gathering</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <div class="gallery-overlay">
+                            <p>Community Event</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Videos</h2>
+                <p>Watch stories of impact and change</p>
+            </div>
+            <div class="videos-grid">
+                <div class="video-container">
+                    <div class="video-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <h3>Education Program Impact</h3>
+                    <p>See how our education program is transforming lives</p>
+                </div>
+                <div class="video-container">
+                    <div class="video-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <h3>Health Camp Coverage</h3>
+                    <p>Watch our health awareness camps in action</p>
+                </div>
+                <div class="video-container">
+                    <div class="video-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <h3>Environmental Action</h3>
+                    <p>Join us in our tree plantation drives</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Photos -->
+    <section class="impact-photos">
+        <div class="container">
+            <div class="section-header">
+                <h2>Before & After Stories</h2>
+                <p>Visual proof of our transformative work</p>
+            </div>
+            <div class="before-after-grid">
+                <div class="before-after-card">
+                    <h3>School Infrastructure</h3>
+                    <div class="before-after">
+                        <div class="before">
+                            <p class="label">Before</p>
+                            <div class="image-box" style="background: linear-gradient(135deg, #ccc 0%, #999 100%);"></div>
+                        </div>
+                        <div class="after">
+                            <p class="label">After</p>
+                            <div class="image-box" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="before-after-card">
+                    <h3>Community Health</h3>
+                    <div class="before-after">
+                        <div class="before">
+                            <p class="label">Before</p>
+                            <div class="image-box" style="background: linear-gradient(135deg, #ccc 0%, #999 100%);"></div>
+                        </div>
+                        <div class="after">
+                            <p class="label">After</p>
+                            <div class="image-box" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="before-after-card">
+                    <h3>Environmental Impact</h3>
+                    <div class="before-after">
+                        <div class="before">
+                            <p class="label">Before</p>
+                            <div class="image-box" style="background: linear-gradient(135deg, #ccc 0%, #999 100%);"></div>
+                        </div>
+                        <div class="after">
+                            <p class="label">After</p>
+                            <div class="image-box" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <!-- <section class="cta-section">
+        <div class="container">
+            <h2>Inspired by Our Work?</h2>
+            <p>Join us in creating more stories of positive change</p>
+            <div class="cta-buttons">
+                <a href="get-involved.html" class="btn btn-light">Get Involved</a>
+                <a href="donate.html" class="btn btn-light">Support Our Work</a>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Punarvaba Foundation</h3>
+                    <p>Building a better future through education, health, and environmental action.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                       
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Get Involved</h4>
+                    <ul>
+                         <li><a href="gallery.html">Gallery</a></li>
+                        <!-- <li><a href="get-involved.html">Volunteer</a></li>
+                        <li><a href="donate.html">Donate</a></li> -->
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Hope & Change NGO. All rights reserved. | Registration No: NGO/2009/12345</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

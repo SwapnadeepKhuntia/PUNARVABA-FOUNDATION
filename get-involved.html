@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Involved - Hope & Change NGO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-heart"></i> Hope & Change NGO
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="programs.html" class="nav-link">Programs</a>
+                <a href="get-involved.html" class="nav-link active">Get Involved</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="donate.html" class="nav-link donate-btn">Donate</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Get Involved</h1>
+            <p>Join us in making a difference</p>
+        </div>
+    </section>
+
+    <!-- Involvement Options -->
+    <section class="involvement-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ways to Support Our Mission</h2>
+                <p>Choose how you'd like to contribute</p>
+            </div>
+
+            <div class="involvement-grid">
+                <!-- Option 1: Volunteer -->
+                <div class="involvement-card">
+                    <div class="card-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Become a Volunteer</h3>
+                    <p>Give your time and skills to help communities in need. Join our team of passionate volunteers making real impact.</p>
+                    <div class="involvement-details">
+                        <h4>Volunteer Opportunities:</h4>
+                        <ul>
+                            <li>Teaching & Education Support</li>
+                            <li>Health Awareness Programs</li>
+                            <li>Environmental Activities</li>
+                            <li>Community Organizing</li>
+                            <li>Event Management</li>
+                            <li>Data & Research Support</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-primary" onclick="scrollToForm('volunteer')">Register as Volunteer</button>
+                </div>
+
+                <!-- Option 2: Internship -->
+                <div class="involvement-card">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Internship Program</h3>
+                    <p>Gain practical experience while contributing to social impact. Perfect for students and early career professionals.</p>
+                    <div class="involvement-details">
+                        <h4>Internship Areas:</h4>
+                        <ul>
+                            <li>Program Coordination</li>
+                            <li>Community Development</li>
+                            <li>Marketing & Communications</li>
+                            <li>Research & Evaluation</li>
+                            <li>Finance & Administration</li>
+                            <li>Digital Media</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-primary" onclick="scrollToForm('internship')">Apply for Internship</button>
+                </div>
+
+                <!-- Option 3: Membership -->
+                <div class="involvement-card">
+                    <div class="card-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Become a Member</h3>
+                    <p>Join our membership program and become an official supporter of our mission with exclusive benefits.</p>
+                    <div class="involvement-details">
+                        <h4>Member Benefits:</h4>
+                        <ul>
+                            <li>Regular newsletters & updates</li>
+                            <li>Exclusive member events</li>
+                            <li>Behind-the-scenes access</li>
+                            <li>Certificate of appreciation</li>
+                            <li>Tax benefits</li>
+                            <li>Annual report access</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-primary" onclick="scrollToForm('membership')">Become a Member</button>
+                </div>
+
+                <!-- Option 4: Support & Donate -->
+                <div class="involvement-card">
+                    <div class="card-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Financial Support</h3>
+                    <p>Your donations directly support our programs and help us reach more communities in need.</p>
+                    <div class="involvement-details">
+                        <h4>Donation Impact:</h4>
+                        <ul>
+                            <li>₹500 - Feeds 5 students for a month</li>
+                            <li>₹1000 - Funds a health check-up camp</li>
+                            <li>₹2000 - Plants 100 trees</li>
+                            <li>₹5000 - Supports skill training for 1 woman</li>
+                            <li>₹10000 - Sponsors a child's education</li>
+                        </ul>
+                    </div>
+                    <a href="donate.html" class="btn btn-primary">Donate Now</a>
+                </div>
+
+                <!-- Option 5: In-kind Donations -->
+                <div class="involvement-card">
+                    <div class="card-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <h3>In-Kind Donations</h3>
+                    <p>Contribute books, clothes, medical supplies, or other items to support our programs directly.</p>
+                    <div class="involvement-details">
+                        <h4>We Accept Donations Of:</h4>
+                        <ul>
+                            <li>Educational books & materials</li>
+                            <li>Clothing & shoes</li>
+                            <li>Medical supplies</li>
+                            <li>School uniforms</li>
+                            <li>Learning aids & equipment</li>
+                            <li>Office supplies</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-primary" onclick="scrollToForm('donation')">Donate Items</button>
+                </div>
+
+                <!-- Option 6: Corporate Partnership -->
+                <div class="involvement-card">
+                    <div class="card-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Corporate Partnership</h3>
+                    <p>Partner with us for CSR initiatives, employee volunteer programs, and community impact projects.</p>
+                    <div class="involvement-details">
+                        <h4>Partnership Opportunities:</h4>
+                        <ul>
+                            <li>CSR program alignment</li>
+                            <li>Employee volunteering</li>
+                            <li>Co-branded initiatives</li>
+                            <li>Cause marketing</li>
+                            <li>Supply partnerships</li>
+                            <li>Mentorship programs</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-primary" onclick="scrollToForm('corporate')">Get in Touch</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="form-section">
+        <div class="container">
+            <div class="form-container">
+                <h2>Get Started Today</h2>
+                <p>Fill out the form below to get involved with Hope & Change NGO</p>
+
+                <form class="involvement-form" id="involveForm">
+                    <div class="form-group">
+                        <label for="formType">How would you like to get involved? *</label>
+                        <select id="formType" name="formType" required>
+                            <option value="">Select an option</option>
+                            <option value="volunteer">Volunteer</option>
+                            <option value="internship">Internship</option>
+                            <option value="membership">Membership</option>
+                            <option value="donation">In-Kind Donation</option>
+                            <option value="corporate">Corporate Partnership</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="city">City *</label>
+                            <input type="text" id="city" name="city" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="skills">Skills / Interests (for volunteers)</label>
+                        <textarea id="skills" name="skills" placeholder="Tell us about your skills or interests"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Message</label>
+                        <textarea id="message" name="message" placeholder="Share any additional information..."></textarea>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I agree to receive updates and communications from Hope & Change NGO</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">Submit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Volunteer Stories</h2>
+                <p>Hear from our volunteers</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <p>"Being a volunteer with Hope & Change has been the most rewarding experience of my life. Seeing the impact our education programs have on children's futures is incredibly fulfilling."</p>
+                    <p class="testimonial-author">- Amit Kumar, Education Volunteer</p>
+                </div>
+                <div class="testimonial">
+                    <p>"My internship here gave me practical experience and a deeper understanding of social work. I've grown not just professionally but personally too."</p>
+                    <p class="testimonial-author">- Neha Sharma, Program Intern</p>
+                </div>
+                <div class="testimonial">
+                    <p>"What impressed me most is the transparency and genuine care the organization shows. Our donations truly make a difference in people's lives."</p>
+                    <p class="testimonial-author">- Rajesh Gupta, Member & Supporter</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Make a Difference?</h2>
+            <p>Join thousands of volunteers and supporters changing lives</p>
+            <div class="cta-buttons">
+                <a href="#involveForm" class="btn btn-light">Get Started Now</a>
+                <a href="contact.html" class="btn btn-light">Have Questions?</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Hope & Change NGO</h3>
+                    <p>Building a better future through education, health, and environmental action.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Get Involved</h4>
+                    <ul>
+                        <li><a href="get-involved.html">Volunteer</a></li>
+                        <li><a href="donate.html">Donate</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Hope & Change NGO. All rights reserved. | Registration No: NGO/2009/12345</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

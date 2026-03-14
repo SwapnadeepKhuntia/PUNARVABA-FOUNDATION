@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - Hope & Change NGO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-heart"></i> Hope & Change NGO
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="programs.html" class="nav-link">Programs</a>
+                <a href="get-involved.html" class="nav-link">Get Involved</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="donate.html" class="nav-link donate-btn active">Donate</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Support Our Mission</h1>
+            <p>Your generosity creates lasting change</p>
+        </div>
+    </section>
+
+    <!-- Why Donate Section -->
+    <section class="why-donate">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Your Donation Matters</h2>
+                <p>Direct impact on real communities</p>
+            </div>
+            <div class="impact-cards">
+                <div class="impact-item">
+                    <div class="impact-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Education</h3>
+                    <p>Your donation helps provide quality education to underprivileged children, giving them hope and opportunities for a better future.</p>
+                </div>
+                <div class="impact-item">
+                    <div class="impact-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Healthcare</h3>
+                    <p>We conduct free health camps and medical services for rural communities who otherwise cannot afford quality healthcare.</p>
+                </div>
+                <div class="impact-item">
+                    <div class="impact-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Environment</h3>
+                    <p>Support environmental protection and tree plantation projects that combat climate change and create green spaces.</p>
+                </div>
+                <div class="impact-item">
+                    <div class="impact-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Food Security</h3>
+                    <p>Help us provide nutritious meals to vulnerable families and ensure no one goes to bed hungry.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Impact -->
+    <section class="donation-impact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Your Donation Impact</h2>
+                <p>See exactly how your contribution helps</p>
+            </div>
+            <div class="impact-grid">
+                <div class="donation-option">
+                    <h3>₹500</h3>
+                    <p>Feeds 5 students for a month</p>
+                    <button class="btn btn-primary" onclick="selectAmount(500)">Donate ₹500</button>
+                </div>
+                <div class="donation-option">
+                    <h3>₹1,000</h3>
+                    <p>Funds a health check-up camp</p>
+                    <button class="btn btn-primary" onclick="selectAmount(1000)">Donate ₹1,000</button>
+                </div>
+                <div class="donation-option">
+                    <h3>₹2,000</h3>
+                    <p>Plants 100 trees</p>
+                    <button class="btn btn-primary" onclick="selectAmount(2000)">Donate ₹2,000</button>
+                </div>
+                <div class="donation-option">
+                    <h3>₹5,000</h3>
+                    <p>Funds skill training for 1 woman</p>
+                    <button class="btn btn-primary" onclick="selectAmount(5000)">Donate ₹5,000</button>
+                </div>
+                <div class="donation-option">
+                    <h3>₹10,000</h3>
+                    <p>Sponsors a child's education for a year</p>
+                    <button class="btn btn-primary" onclick="selectAmount(10000)">Donate ₹10,000</button>
+                </div>
+                <div class="donation-option">
+                    <h3>Custom</h3>
+                    <p>Choose your own donation amount</p>
+                    <button class="btn btn-primary" onclick="selectAmount('custom')">Custom Amount</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Methods -->
+    <section class="donation-methods">
+        <div class="container">
+            <div class="section-header">
+                <h2>How to Donate</h2>
+                <p>Multiple convenient options to support us</p>
+            </div>
+            <div class="methods-grid">
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>UPI Payment</h3>
+                    <p>Fast and secure payment directly from your mobile</p>
+                    <p class="method-detail"><strong>UPI ID:</strong> hopeandchange@upi</p>
+                </div>
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>Bank Transfer</h3>
+                    <p>Direct bank deposit for larger donations</p>
+                    <div class="bank-details">
+                        <p><strong>Account Name:</strong> Hope & Change NGO</p>
+                        <p><strong>Account No:</strong> 1234567890</p>
+                        <p><strong>IFSC Code:</strong> SBIN0001234</p>
+                        <p><strong>Bank:</strong> State Bank of India</p>
+                    </div>
+                </div>
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Online Payment</h3>
+                    <p>Secure online donation through payment gateway</p>
+                    <button class="btn btn-primary" onclick="goToPaymentGateway()">Donate Online</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Form -->
+    <section class="form-section">
+        <div class="container">
+            <div class="form-container">
+                <h2>Complete Your Donation</h2>
+                <p>Fill in your details to process your donation</p>
+
+                <form class="donation-form" id="donationForm">
+                    <div class="form-group">
+                        <label for="donationType">Donation Type *</label>
+                        <select id="donationType" name="donationType" required>
+                            <option value="">Select type</option>
+                            <option value="one-time">One-time Donation</option>
+                            <option value="monthly">Monthly Recurring</option>
+                            <option value="yearly">Yearly Donation</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="amount">Donation Amount (₹) *</label>
+                        <input type="number" id="amount" name="amount" placeholder="Enter amount" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Select Fund/Program *</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="fund" value="general" required> General Fund</label>
+                            <label><input type="radio" name="fund" value="education"> Education Program</label>
+                            <label><input type="radio" name="fund" value="health"> Health Program</label>
+                            <label><input type="radio" name="fund" value="environment"> Environment Program</label>
+                            <label><input type="radio" name="fund" value="women"> Women Empowerment</label>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="city">City</label>
+                            <input type="text" id="city" name="city">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="paymentMethod">Payment Method *</label>
+                        <select id="paymentMethod" name="paymentMethod" required>
+                            <option value="">Select method</option>
+                            <option value="upi">UPI</option>
+                            <option value="bank">Bank Transfer</option>
+                            <option value="card">Debit/Credit Card</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="anonymous" name="anonymous">
+                        <label for="anonymous">Make this donation anonymous</label>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="receipt" name="receipt" checked>
+                        <label for="receipt">Send me a donation receipt</label>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="updates" name="updates" checked>
+                        <label for="updates">Send me updates on how my donation is being used</label>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I agree to the terms and conditions</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">Proceed to Payment</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transparency Section -->
+    <section class="transparency-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Financial Transparency</h2>
+                <p>Full accountability of how funds are utilized</p>
+            </div>
+            <div class="transparency-content">
+                <div class="transparency-chart">
+                    <h3>Fund Allocation</h3>
+                    <div class="fund-allocation">
+                        <div class="fund-bar">
+                            <div class="fund-segment" style="width: 35%; background: #667eea;">
+                                <span>35% Education</span>
+                            </div>
+                            <div class="fund-segment" style="width: 25%; background: #f5576c;">
+                                <span>25% Health</span>
+                            </div>
+                            <div class="fund-segment" style="width: 20%; background: #43e97b;">
+                                <span>20% Environment</span>
+                            </div>
+                            <div class="fund-segment" style="width: 15%; background: #fa709a;">
+                                <span>15% Women</span>
+                            </div>
+                            <div class="fund-segment" style="width: 5%; background: #999;">
+                                <span>5% Admin</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="transparency-info">
+                    <h3>How We Use Your Donation</h3>
+                    <ul class="allocation-list">
+                        <li><strong>35%</strong> - Education Programs & Scholarships</li>
+                        <li><strong>25%</strong> - Health Camps & Medical Support</li>
+                        <li><strong>20%</strong> - Environmental Initiatives</li>
+                        <li><strong>15%</strong> - Women Empowerment Programs</li>
+                        <li><strong>5%</strong> - Administrative & Operational Costs</li>
+                    </ul>
+                    <p class="trust-note">We maintain 95% fund utilization rate with minimal administrative overhead. All financial reports are audited annually and available for public review.</p>
+                    <a href="#" class="btn btn-outline">Download Annual Report</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tax Benefits -->
+    <section class="tax-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tax Benefits</h2>
+                <p>Donate and save taxes under Section 80G</p>
+            </div>
+            <div class="tax-info">
+                <div class="tax-card">
+                    <h3>Section 80G Benefit</h3>
+                    <p>Donations to Hope & Change NGO are eligible for 50% deduction under Section 80G of the Income Tax Act.</p>
+                    <p><strong>Example:</strong> If you donate ₹10,000, you can claim ₹5,000 deduction on your income tax.</p>
+                </div>
+                <div class="tax-card">
+                    <h3>GST Invoice</h3>
+                    <p>We provide official GST invoices for all donations above ₹1,000 for your records.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Your Donation Changes Lives</h2>
+            <p>Join thousands of supporters building a better future</p>
+            <div class="cta-buttons">
+                <button class="btn btn-light" onclick="document.getElementById('donationForm').scrollIntoView()">Donate Now</button>
+                <a href="contact.html" class="btn btn-light">Have Questions?</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Hope & Change NGO</h3>
+                    <p>Building a better future through education, health, and environmental action.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Get Involved</h4>
+                    <ul>
+                        <li><a href="get-involved.html">Volunteer</a></li>
+                        <li><a href="donate.html">Donate</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Hope & Change NGO. All rights reserved. | Registration No: NGO/2009/12345</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

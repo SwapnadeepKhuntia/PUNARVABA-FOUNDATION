@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Hope & Change NGO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-heart"></i> <span>PUNARVABA FOUNDATION</span> 
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="programs.html" class="nav-link">Programs</a>
+                <!-- <a href="get-involved.html" class="nav-link">Get Involved</a> -->
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <!-- <a href="donate.html" class="nav-link donate-btn">Donate</a> -->
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch with Hope & Change NGO</p>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Multiple ways to reach us</p>
+            </div>
+
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Our Address</h3>
+                    <p>Hope & Change NGO</p>
+                    <p>123 Community Avenue</p>
+                    <p>New Delhi, Delhi 110001</p>
+                    <p>India</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Phone</h3>
+                    <p><strong>Main Line:</strong> +91 11-2345-6789</p>
+                    <p><strong>Donations:</strong> +91 98765-43210</p>
+                    <p><strong>Volunteering:</strong> +91 98765-43211</p>
+                    <p><strong>Office Hours:</strong> 9 AM - 6 PM (Mon-Fri)</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p><strong>General:</strong> info@hopeandchange.org</p>
+                    <p><strong>Donations:</strong> donate@hopeandchange.org</p>
+                    <p><strong>Volunteering:</strong> volunteer@hopeandchange.org</p>
+                    <p><strong>Press/Media:</strong> media@hopeandchange.org</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Office Hours</h3>
+                    <p><strong>Monday - Friday:</strong> 9:00 AM - 6:00 PM</p>
+                    <p><strong>Saturday:</strong> 10:00 AM - 4:00 PM</p>
+                    <p><strong>Sunday:</strong> Closed</p>
+                    <p><strong>Public Holidays:</strong> Closed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="form-section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-form-container">
+                    <h2>Send us a Message</h2>
+                    <p>Fill out the form below and we'll get back to you as soon as possible</p>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="donation">Donation</option>
+                                <option value="volunteer">Volunteering</option>
+                                <option value="partnership">Partnership</option>
+                                <option value="media">Media & Press</option>
+                                <option value="complaint">Feedback/Complaint</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Please share your message..." required></textarea>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">Subscribe to our newsletter</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-map-container">
+                    <h2>Visit Our Office</h2>
+                    <div class="map-placeholder" style=" border-radius: 10px; height: 400px; display: flex; align-items: center; justify-content: center; color: white; font-size: 18px;">
+                        <div style="margin-top: 60px;">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29453.640585904326!2d88.36645294166459!3d22.664782235107765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f89db5dd4c6bbd%3A0x305e2dbcd970b657!2sBelghoria%2C%20Kolkata%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1773471483820!5m2!1sen!2sin" width="500" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                    <div style="margin-top: 100px;">
+                        <h3>Nearby Transportation</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li><i class="fas fa-train"></i> Metro Station: 500 meters away</li>
+                            <li><i class="fas fa-bus"></i> Bus Stop: 200 meters away</li>
+                            <li><i class="fas fa-parking"></i> Parking Available: Yes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media -->
+    <section class="social-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Follow Us</h2>
+                <p>Stay updated on our activities and impact</p>
+            </div>
+
+            <div class="social-grid">
+                <div class="social-card">
+                    <a href="https://facebook.com/" class="social-link facebook">
+                        <i class="fab fa-facebook-f"></i>
+                        <h3>Facebook</h3>
+                        <p>Join our Facebook community</p>
+                        <span>@HopeAndChangeNGO</span>
+                    </a>
+                </div>
+                <div class="social-card">
+                    <a href="https://instagram.com/" class="social-link instagram">
+                        <i class="fab fa-instagram"></i>
+                        <h3>Instagram</h3>
+                        <p>See our daily activities</p>
+                        <span>@HopeAndChangeNGO</span>
+                    </a>
+                </div>
+                <div class="social-card">
+                    <a href="https://twitter.com/" class="social-link twitter">
+                        <i class="fab fa-twitter"></i>
+                        <h3>Twitter</h3>
+                        <p>Follow our updates and news</p>
+                        <span>@HopeChange_NGO</span>
+                    </a>
+                </div>
+                <div class="social-card">
+                    <a href="https://youtube.com/" class="social-link youtube">
+                        <i class="fab fa-youtube"></i>
+                        <h3>YouTube</h3>
+                        <p>Watch our videos and stories</p>
+                        <span>Hope & Change NGO</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3><i class="fas fa-plus"></i> How can I start volunteering?</h3>
+                    <p>You can register as a volunteer through our "Get Involved" page, fill out the volunteer form, and we'll contact you with available opportunities.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-plus"></i> Are donations tax-deductible?</h3>
+                    <p>Yes! We are registered under Section 80G, so donations are 50% tax deductible. You'll receive an official receipt for tax purposes.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-plus"></i> How are funds utilized?</h3>
+                    <p>95% of funds go directly to programs (35% education, 25% health, 20% environment, 15% women empowerment) and only 5% covers administration.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-plus"></i> Can I make a one-time donation?</h3>
+                    <p>Absolutely! You can make quick one-time donations through UPI, online payment, or bank transfer without any commitment for recurring donations.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-plus"></i> Do you accept in-kind donations?</h3>
+                    <p>Yes, we accept books, clothes, medical supplies, and learning materials. Contact us for details about drop-off locations.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-plus"></i> How can businesses partner with us?</h3>
+                    <p>We welcome corporate partnerships for CSR initiatives. Email us at corporate@hopeandchange.org to discuss possibilities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <!-- <section class="cta-section">
+        <div class="container">
+            <h2>Let's Stay Connected</h2>
+            <p>Subscribe to our newsletter for updates and impact stories</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button class="btn btn-primary">Subscribe</button>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Punarvaba Foundation</h3>
+                    <p>Building a better future through education, health, and environmental action.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                       
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Get Involved</h4>
+                    <ul>
+                         <li><a href="gallery.html">Gallery</a></li>
+                        <!-- <li><a href="get-involved.html">Volunteer</a></li>
+                        <li><a href="donate.html">Donate</a></li> -->
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Hope & Change NGO. All rights reserved. | Registration No: NGO/2009/12345</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
